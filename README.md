@@ -1,4 +1,4 @@
-# NGSA Web POC
+# NGSA Web with Common Code POC
 
 React starter app served by Vite.
 
