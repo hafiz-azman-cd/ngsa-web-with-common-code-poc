@@ -1,0 +1,5 @@
+registry=https://registry.npmjs.org/
+@ngsa:registry=https://<domain>-<account-id>.d.codeartifact.<region>.amazonaws.com/npm/<repository>/
+
+# Do not commit a real .npmrc token. Generate auth locally with:
+# npm run codeartifact:login
